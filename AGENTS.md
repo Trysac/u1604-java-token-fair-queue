@@ -24,9 +24,8 @@ OSV-Scanner over `pom.xml`. It stops at the first failure.
 
 | Path | Content |
 |---|---|
-| `src/main/java/io/github/trysac/java_token_fair_queue/` | The library; its public classes are the public API. |
+| `src/main/java/io/github/trysac/java_token_fair_queue/` | The library and its example (`Main`); its public classes are the public API. |
 | `src/test/java/io/github/trysac/java_token_fair_queue/` | JUnit 5 tests (`*Test.java`) and jqwik property tests. |
-| `src/test/resources/fixtures/` | Optional fixtures and golden files used by tests. |
 | `scripts/` | The single definition of the quality gates (`Check.java`) and the factory's dependency tool. |
 | `docs/` | Architecture, decisions (ADRs), testing, security, project record, stack. |
 | `fabrica.json` | Install and check commands used by the factory and CI. |

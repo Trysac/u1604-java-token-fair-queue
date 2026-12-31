@@ -16,8 +16,8 @@ Thanks for helping improve `io.github.trysac:java-token-fair-queue`.
 Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```text
-feat: add strict mode to normalize
-fix: reject tab-only input
+feat: add a pause method to the queue
+fix: refund a task cancelled before it runs
 docs: document the thrown exceptions
 ```
 
