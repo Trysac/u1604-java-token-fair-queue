@@ -9,4 +9,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- Initial project structure from the factory utility template.
+- `TokenFairQueue`: weighted fair sharing of a model by tokens, with concurrency limits, cancellation, timeouts and metrics per client.
